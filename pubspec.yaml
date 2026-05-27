@@ -1,0 +1,17 @@
+name: service_locator
+description: A decoupled service locator package providing dependency injection with abstract interface layer and environment support.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  get_it: ^9.2.0
+  injectable: ^2.5.1
+  meta: ^1.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
